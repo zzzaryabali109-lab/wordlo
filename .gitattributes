@@ -1,0 +1,2 @@
+*.sh text eol=lf
+wordly-plus-main/** filter=lfs diff=lfs merge=lfs -text
